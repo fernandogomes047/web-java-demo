@@ -8,7 +8,7 @@ import jakarta.servlet.http.HttpServletResponse;
 
 import java.io.IOException;
 
-@WebServlet("*/produto/*")
+@WebServlet("/produto/*")
 public class atividade4 extends HttpServlet {
 
     @Override
